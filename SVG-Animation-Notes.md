@@ -23,6 +23,8 @@ svgroot.unpauseAnimations()
 svgroot.pauseAnimations()
 ```
 
+[SVG with react](https://divdev.io/animating-SVG/)
+
 ## SVG loading
 
 [Loding 1](https://codepen.io/nikhil8krishnan/pen/rVoXJa)
