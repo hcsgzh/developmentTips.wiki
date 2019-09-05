@@ -2,6 +2,9 @@
 ## Background
 Git becomes more popular recently. However, there are always environments where you can not use git. For example, a historical project uses SVN and not easy to change to Git. But I still want to use Git. So I am going to write down how I use Git locally as a Code Version control and trace tool without pushing your code to a remote server.
 
+## Prerequisite
+Git installed. Go to [the Git website](https://git-scm.com/downloads) to download and install it.
+
 ## Overview
 I am going to talk about how to create your own git repository on your local directories, such as your local machine or your USB driver. In the end, I will mention how to write a note when you commit.
 
@@ -24,6 +27,7 @@ git init demo.git --bare
 
 Now I create a git repo in ~/server_repo/demo.git
 
+## Use the git repo
 Go to my workspace, and use `git clone ~/server_repo/demo.git` to get the repo.
 Then I can use following git commands.
 
