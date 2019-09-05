@@ -66,7 +66,7 @@ git add .    # add the files that you want to track
 git commit -m "init <project name>"  # first commit
 git push     # this is an option. 
 ```
-Note: git push action, it depends on if you want to share the project or just develop the project on the machine. If you would share the project, you can use public git repository like github, or you want to bring the project to your other machines and countiuos to work on it, you can check above out.
+Note: git push action, it depends on if you want to share the project or just develop the project on the machine. If you would share the project, you can use public git repository like github, or you want to bring the project to your other machines and continues to work on it, you can check above out.
 If you won't share the project, you don't need to do git push and git pull actions. So your project will remind in the folder on your machine.
 
 After change or develop code, I will do the following git actions.
@@ -79,7 +79,7 @@ git commit
 # Check out the last section, How to Write a Git Commit Message.
 
 # option 1
-# share or backup your code on public repository.
+# share or backup your code on a public repository.
 # use github
 
 # option 2
@@ -135,7 +135,7 @@ HEAD is now at 97fdb7e tnt new say hi
 ```
 
 Then you can work on from there.
-Or you want jump back to the last commit.
+Or you want to jump back to the latest commit.
 ```sh
 git checkout master
 # result will be below.
@@ -168,7 +168,7 @@ $ git push origin HEAD        # push the current branch to remote
 
 $ git checkout master         # back to master branch now
 ```
- - If you have changes in the specific commit and don't want to keep the changes, you can do `stash` or `reset` then checkout to `master` (or, any other branch).
+ - If you have changed in the specific commit and don't want to keep the changes, you can do `stash` or `reset` then checkout to `master` (or, any other branch).
 ```sh
 # stash
 $ git add -A
