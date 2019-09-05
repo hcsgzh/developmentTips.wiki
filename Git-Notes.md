@@ -56,3 +56,136 @@ Then I can use the git commands.
 There are no actual rules for writing a Git commit message. But for easy reading afterwards, keep the commit messages within a concise and consistent form will make your life easier.
 
 [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
+
+## Git common usage
+When I use git for my projects, the following actions will usually occur.
+```sh
+# start using git in the project
+git init     # initialise git
+git add .    # add the files that you want to track
+git commit -m "init <project name>"  # first commit
+git push     # this is an option. 
+```
+Note: git push action, it depends on if you want to share the project or just develop the project on the machine. If you would share the project, you can use public git repository like github, or you want to bring the project to your other machines and countiuos to work on it, you can check above out.
+If you won't share the project, you don't need to do git push and git pull actions. So your project will remind in the folder on your machine.
+
+After change or develop code, I will do the following git actions.
+```sh
+git status    # just check how many files I have changed
+git add .     # add all changed files
+git commit    
+# note: I did not use the -m, because I will write a long git commit 
+# message to describe what I have changed in this git commit. 
+# Check out the last section, How to Write a Git Commit Message.
+
+# option 1
+# share or backup your code on public repository.
+# use github
+
+# option 2
+# share or backup your code on local storage.
+# check out the previous sections
+
+# Again, git push and git pull actions are for sharing or backup your code,
+# if you don't need it, you don't have to do it.
+```
+
+### Git Jump around your commits
+It will happen that you develop a project after a while, you might mess up some code. So you would like to jump back to a specific commit.
+Use `git log`.
+```sh
+git log
+# you will see below.
+commit f85a5ecc2b50013b85f6aabc3a136941d6374add (HEAD -> master, origin/master, origin/HEAD)
+Author: hugh <hcsgzh@gmail.com>
+Date:   Thu Sep 5 18:11:29 2019 +1200
+
+    existed_code day hi back
+
+commit 97fdb7e586c3b80e0c6e5a932881e8ba273fb59c
+Author: hcsgzh <hcsgzh@gmail.com>
+Date:   Thu Sep 5 18:09:46 2019 +1200
+
+    tnt new say hi
+
+commit ceea981492aab3e1160bb025630b56a01067b052
+Author: hugh <hcsgzh@gmail.com>
+Date:   Thu Sep 5 18:04:16 2019 +1200
+
+    init git
+```
+
+Use `git checkout <commit-sha>`.
+```sh
+git checkout 97fdb7e586c3b80e0c6e5a932881e8ba273fb59c
+
+# result will be
+Note: checking out '97fdb7e586c3b80e0c6e5a932881e8ba273fb59c'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by performing another checkout.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -b with the checkout command again. Example:
+
+  git checkout -b <new-branch-name>
+
+HEAD is now at 97fdb7e tnt new say hi
+```
+
+Then you can work on from there.
+Or you want jump back to the last commit.
+```sh
+git checkout master
+# result will be below.
+Previous HEAD position was 97fdb7e tnt new say hi
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+```
+--------
+
+You can `stash` (save the changes in temporary box) then, back to `master` branch HEAD.
+```sh
+$ git add .
+$ git stash
+$ git checkout master
+```
+-------
+Jump Over Commits Back and Forth:
+
+ - Go to a specific `commit-sha`.
+```sh
+$ git checkout <commit-sha>
+```
+ - If you have uncommitted changes here then, you can checkout a new branch, Add, Commit, Push the current branch to the remote.
+```sh
+# checkout a new branch, add, commit, push
+$ git checkout -b <branch-name>
+$ git add .
+$ git commit -m 'Changes in the commit'
+$ git push origin HEAD        # push the current branch to remote 
+
+$ git checkout master         # back to master branch now
+```
+ - If you have changes in the specific commit and don't want to keep the changes, you can do `stash` or `reset` then checkout to `master` (or, any other branch).
+```sh
+# stash
+$ git add -A
+$ git stash
+$ git checkout master
+
+# reset
+$ git reset --hard HEAD
+$ git checkout master
+```
+ - After checking out a specific commit if you have no uncommitted change then, just back to `master` or `other` branch.
+```sh
+$ git status          # see the changes
+$ git checkout master
+
+# or, shortcut
+$ git checkout -      # back to the previous state
+```
+## Reference
+[Git checkout](https://stackoverflow.com/questions/42082338/git-checkout-switching-back-to-head/42082377)
