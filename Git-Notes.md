@@ -6,7 +6,7 @@ Git becomes more popular recently. However, there are always environments where 
 Go to [the Git website](https://git-scm.com/downloads) to download and install it.
 
 ## Overview
-I am going to talk about how to create your own git repository on your local directories, such as your local machine or your USB driver. Then I will describe how to use it by two scenarios, new project and existed project. In the end, I will mention how to write a note when you commit.
+I am going to talk about how to create your own git repository on your local directories, such as your local machine or your USB driver. Then I will describe how to use it by two scenarios, new project and existed project. In the end, I will mention how to write a note when you commit and common usage of git commands.
 
 ## Create a git repo
 
