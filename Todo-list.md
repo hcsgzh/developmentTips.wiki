@@ -1,6 +1,6 @@
 ## Learning Todo List
 
- - [ ]  Frontend, A Graph library, D3 with React.
+ * [ ]  Frontend, A Graph library, D3 with React.
 
  - [ ]  Frontend, A Practice project, a treeview library in react.
 
@@ -9,7 +9,7 @@
  - [ ]  Security. The Rootkit Arsenal Escape and Evasion in the Dark Corners of the System
 
  - [ ]  Linux OS. Beginning Linux Programming
-   - [x] Chapter 1
-   - [ ] Chapter 2
-   - [ ] Chapter 3
+   1. [x] Chapter 1
+   2. [X] Chapter 2
+   3. [ ] Chapter 3
  - [ ]  C++. Starting Out with C++ from Control Structures to Objects 9th
