@@ -20,7 +20,7 @@ Object-orienred programming (OOP), on the other hand, is centered on the object.
 
 ### Code explaination
 
-The `#include <iostream>` statement is a preprocessor directive.
+The `#include <iostream>` statement is a preprocessor directive. The #include directive causes the contents of another file to be inserted into the program. 
 
 ```
 cout << "Hello World!";
@@ -28,3 +28,9 @@ cout << "Hello World!";
 The cout (pronounced "see out ") object to display messages on the computer's screen.
 
 The statement, `using namespace std;`, declares that the program will be accessing entities whose names are part of the namespace called std. The reason the program needs access to the std namespace is because every name created by the iostream file is part of that namespace. In order for a program to use the entities in iostream, it must have access to the std namespace. 
+
+To end up a line in cout, `endl ` can be used. `endl ` can be pronounced "end-line" or "end-L". Every time cout encounters an endl stream manipulator, it advances the output position to the beginning of the next line for subsequent printing. The manipulator can be inserted anywhere in the stream of characters sent to cout, outside the double quotes.
+```
+cout << "I like " << endl << "dog";
+```
+Another way to cause cout to go to a new line is to insert an escape sequence in the string itself. The newline escape sequence is \n. 
