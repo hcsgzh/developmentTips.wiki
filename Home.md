@@ -18,3 +18,7 @@ This is my notes when I have a problem.
 [React hooks you should know about](https://dev.to/yashints/react-hooks-you-should-know-about-21fi)
 
 [My Hacktoberfest personal challenge: I'm writing a game in 7 days!](https://dev.to/deleteman123/my-hacktoberfest-personal-challenge-i-m-writing-a-game-in-7-days-eg)
+
+### Thoughts
+
+[How to become a computer scientist](https://github.com/hcsgzh/developmentTips/wiki/Thoughts-about-software-development)
