@@ -51,6 +51,15 @@ git push <~/server_repo/demo.git> master
 
 Then I can use the git commands.
 
+Go to another computer folder where you want to continue the project.
+```sh
+git clone <~/server_repo/demo.git>
+cd demo
+git status
+```
+Now you can work on the computer for the project.
+
+
 ## How to Write a Git Commit Message
 
 There are no actual rules for writing a Git commit message. But for easy reading afterwards, keep the commit messages within a concise and consistent form will make your life easier.
