@@ -59,6 +59,24 @@ git status
 ```
 Now you can work on the computer for the project.
 
+In USB/Local computers, on a single computer, nothing special is needed. Run `git init` in your desired directory and work with Git as you normally would.
+1. Create a 'remote' repository:
+```sh
+$ git init --bare /mnt/Stick/Repositories/git_demo.git
+```
+2. In computer 1, push everything to it:
+```sh
+$ cd ~/git_demo
+$ git remote add usb /mnt/Stick/Repositories/git_demo.git
+$ git push usb master
+```
+3. In computer 2, well, same as always.
+```sh
+$ git remote add usb /mnt/Stick/Repositories/git_demo.git
+$ git pull usb
+```
+Ref: https://superuser.com/questions/1367571/using-git-across-multiple-systems-without-network-access
+Internal server with SSH, go to the link to see.
 
 ## How to Write a Git Commit Message
 
