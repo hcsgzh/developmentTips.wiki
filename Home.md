@@ -22,3 +22,6 @@ This is my notes when I have a problem.
 ### Thoughts
 
 [How to become a computer scientist](https://github.com/hcsgzh/developmentTips/wiki/Thoughts-about-software-development)
+
+### Learning Material
+[Books for learning](https://github.com/sanigo/books)
