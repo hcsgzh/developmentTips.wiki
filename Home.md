@@ -25,3 +25,6 @@ This is my notes when I have a problem.
 
 ### Learning Material
 [Books for learning](https://github.com/sanigo/books)
+
+### Code quality
+[The Importance of Code Quality, Explained](https://hackernoon.com/the-importance-of-code-quality-explained-de4i3wdi)
